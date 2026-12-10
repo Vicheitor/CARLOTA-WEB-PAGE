@@ -304,21 +304,24 @@ main:focus { outline: none; }
 .hero-home { display: grid; background: var(--niebla); }
 
 /* Marco clásico: paspartú Piedra, filete Pino y una placa con el logo al pie. */
+/* En celular, retrato cuadrado y centrado: una franja ancha cortaba la frente y el mentón.
+   Su tamaño deja los accesos a materias sobre el aviso de cookies a 390 px (lo verifica npm test). */
 .hero-media {
-  margin: 1.25rem var(--gutter) 0;
+  width: min(100% - 2 * var(--gutter), 10.5rem);
+  margin: 1rem auto 0;
   padding: 0.6rem;
   border: 1px solid var(--pino);
   background: var(--piedra);
   box-shadow: 0 24px 48px -30px rgba(30, 42, 44, 0.5);
 }
-.hero-media img { display: block; width: 100%; height: clamp(9rem, 36vw, 19rem); object-fit: cover; object-position: 50% 45%; }
-.hero-home--portrait .hero-media img { object-position: 50% 42%; }
+.hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 45%; }
+.hero-home--portrait .hero-media img { object-position: 50% 12%; }
 
 .hero-badge { display: none; }
 
 .hero-content {
   container-type: inline-size;
-  padding: 2rem var(--gutter) 3.5rem;
+  padding: 1.25rem var(--gutter) 3.5rem;
 }
 .hero-text { max-width: 40rem; }
 
